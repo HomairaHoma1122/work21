@@ -1,0 +1,8 @@
+:root{
+    --color-brand: #39DB4A;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
